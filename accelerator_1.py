@@ -8,8 +8,8 @@ from scipy.integrate import solve_ivp
 # PARÂMETROS DO SISTEMA
 # =========================================================
 m = 10.0          # massa do carrinho [kg]
-k = 100.0         # constante elástica equivalente [N/m]--> tipico eslastico de academia
-x0 = 5.0          # alongamento inicial do elástico [m]
+k = 232.0         # constante elástica equivalente [N/m]--> tipico eslastico de academia
+x0 = 2.0          # alongamento inicial do elástico [m]
 
 mu = 0.02         # coeficiente de atrito Coulomb [-]
 c = 2.0           # atrito viscoso [N.s/m]
